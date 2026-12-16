@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
-import { collectEditableFields, collectRelationFallbacks, filterEditableFields } from '../lib/collectEditableFields.js'
+import {
+  collectEditableFields,
+  collectRelationFallbacks,
+  filterEditableFields,
+} from '../lib/collectEditableFields.js'
 
 describe('collectEditableFields', () => {
   it('collects nested editable fields', () => {

@@ -4,8 +4,7 @@ export const Pages: CollectionConfig = {
   slug: 'pages',
   admin: {
     livePreview: {
-      url: ({ data }) =>
-        `/pages/${data?.slug ?? 'home'}?payloadLivePreview=true&collection=pages`,
+      url: ({ data }) => `/pages/${data?.slug ?? 'home'}?payloadLivePreview=true&collection=pages`,
     },
     useAsTitle: 'title',
   },
