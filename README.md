@@ -124,3 +124,9 @@ Noncommercial use is free under the [PolyForm Noncommercial License 1.0.0](LICEN
 Commercial use requires a paid license from Artus Engineering. See [COMMERCIAL.md](COMMERCIAL.md).
 
 Copyright 2026 Artus Engineering
+
+## Biome
+
+Run `pnpm run lint` for read-only checks and `pnpm run format` to format the project. Use `pnpm run lint:fix` to apply safe fixes.
+
+ESLint runs only the additional rules, including checks whose options or behavior differ from Biome. Both tools fail on warnings. Prettier remains for non-code formats.

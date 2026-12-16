@@ -6,7 +6,7 @@ import {
   createRelationFallbacksEndpoint,
   type VisualEditorPluginState,
 } from './endpoints/visualEditorEndpoints.js'
-import { type PayloadVisualEditorConfig, type VisualEditorCollectionConfig } from './types.js'
+import type { PayloadVisualEditorConfig, VisualEditorCollectionConfig } from './types.js'
 
 export const VISUAL_EDITOR_ADMIN_PATH =
   '@artus-engineering/payload-visual-editor/client#VisualEditorControls'

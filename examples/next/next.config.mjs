@@ -7,7 +7,8 @@ const dirname = path.dirname(fileURLToPath(import.meta.url))
 const aliases = {
   '@payload-config': './payload.config.ts',
   '@artus-engineering/payload-visual-editor/client': '../../packages/plugin/src/exports/client.ts',
-  '@artus-engineering/payload-visual-editor-client/react': '../../packages/client/src/react/index.tsx',
+  '@artus-engineering/payload-visual-editor-client/react':
+    '../../packages/client/src/react/index.tsx',
 }
 
 /** @type {import('next').NextConfig} */

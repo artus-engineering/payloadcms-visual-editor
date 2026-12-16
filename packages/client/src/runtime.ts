@@ -115,9 +115,9 @@ export class VisualEditorRuntime {
     return findFieldPathByText(entries, text)
   }
 
-  resolveBlockFromTarget(target: EventTarget | null):
-    | { blockPath: string; blockType: string; index: number }
-    | undefined {
+  resolveBlockFromTarget(
+    target: EventTarget | null,
+  ): { blockPath: string; blockType: string; index: number } | undefined {
     if (!(target instanceof HTMLElement)) {
       return undefined
     }
@@ -413,7 +413,11 @@ export class VisualEditorRuntime {
     const toolbar = document.createElement('div')
     toolbar.className = 'artus-ve-block-toolbar'
 
-    const actions: Array<{ direction?: 'down' | 'up'; label: string; type: BlockToolbarAction['type'] }> = [
+    const actions: Array<{
+      direction?: 'down' | 'up'
+      label: string
+      type: BlockToolbarAction['type']
+    }> = [
       { direction: 'up', label: 'Up', type: 'move' },
       { direction: 'down', label: 'Down', type: 'move' },
       { label: 'Duplicate', type: 'duplicate' },

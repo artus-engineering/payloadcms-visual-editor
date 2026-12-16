@@ -75,15 +75,10 @@ export type BlockOperation =
       type: typeof MESSAGE_TYPES.BLOCK_OPERATION
     }
 
-export type VisualEditorClientMessage =
-  | BlockOperation
-  | FieldFocusMessage
-  | FieldUpdateMessage
+export type VisualEditorClientMessage = BlockOperation | FieldFocusMessage | FieldUpdateMessage
 
 export type VisualEditorAdminMessage =
-  | ModeChangeMessage
-  | SyncFieldsMessage
-  | SyncRelationFallbacksMessage
+  ModeChangeMessage | SyncFieldsMessage | SyncRelationFallbacksMessage
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null

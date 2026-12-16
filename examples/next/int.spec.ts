@@ -9,7 +9,19 @@ let payload: Awaited<ReturnType<typeof getPayload>>
 
 describe('visual editor plugin integration', () => {
   beforeAll(async () => {
-    payload = await getPayload({ config })
+    payload = await getPayload({
+      config: {
+        ...(await config),
+        email: () => ({
+          name: 'integration',
+          defaultFromName: 'Tests',
+          defaultFromAddress: 'tests@example.test',
+          async sendEmail() {
+            throw new Error('Unexpected email in integration test')
+          },
+        }),
+      },
+    })
   })
 
   afterAll(async () => {
